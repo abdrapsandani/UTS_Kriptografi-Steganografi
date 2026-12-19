@@ -1,0 +1,5 @@
+{
+    "algoritma": "PBKDF2-HMAC-SHA256",
+    "iterasi": 600000,
+    "salt": "28d33fe8454f1e4d1f2b56d42c8a1e2d"
+}
