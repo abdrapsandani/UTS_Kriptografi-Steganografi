@@ -21,8 +21,6 @@ Seluruh pengujian menggunakan data simulasi atau dummy dan tidak menggunakan dok
 
 ## Struktur Folder
 
-- `data/` : Penyimpanan data pendukung.
-- `hasil_pengujian/` : Penyimpanan hasil pengujian.
 - `screenshot/` : Bukti pelaksanaan pengujian.
 - `soal_2/` : Program Vigenère, analisis frekuensi, dan AES-GCM.
 - `soal_3/` : Program steganografi LSB, ekstraksi, PSNR, robustness, dan histogram.
@@ -109,3 +107,5 @@ python uji_rotasi_kunci.py
 Abdullah Rapsandani  
 Universitas Siber Asia  
 Program Studi Informatika
+
+## TERIMA KASIH
